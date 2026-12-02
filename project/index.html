@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discover Ghana | Akwaaba - Welcome to Ghana</title>
+    <meta name="description" content="Discover Ghana - your tourism and culture guide to Accra, Kumasi, Cape Coast, food, festivals and travel tips for first-time visitors.">
+    <meta name="author" content="Joseph Cudjoe Goka">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700;900&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/project.css">
+    <link rel="stylesheet" href="styles/project-large.css">
+    <script src="scripts/project.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1><a href="index.html">🇬🇭 Discover Ghana</a></h1>
+        <p>Akwaaba - Welcome to Ghana</p>
+        <button id="menu"></button>
+        <nav>
+            <ul class="navigation">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="culture.html">Food & Festivals</a></li>
+                <li><a href="plan.html">Plan Your Trips</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200&q=70" alt="Beautiful beach in Cape Coast, Ghana" width="1200" height="380" fetchpriority="high">
+            <div class="hero-text">
+                <h2>Akwaaba to Ghana</h2>
+                <p>Warm people, rich history, vibrant markets and beautiful beaches.</p>
+                <a class="btn" href="plan.html">Plan Your Trip</a>
+            </div>
+        </section>
+        <p id="savedPlan"></p>
+        <p>Favorites Saved: <span id="favCount">0</span> ❤️</p>
+        <h2>Explore Ghana</h2>
+        <div class="grid">
+            <article class="card">
+                <img src="https://images.unsplash.com/photo-1577948000111-9c970dfe3743?w=800&q=70" alt="Accra city in Ghana" loading="lazy" width="800" height="200">
+                <div class="card-body">
+                    <h3>Destinations</h3>
+                    <p>From Accra to Tamale - 6 must-see places.</p>
+                    <a class="btn" href="destinations.html">Explore</a>
+                </div>
+            </article>
+            <article class="card">
+                <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800&q=70" alt="Ghanaian food like Jollof rice" loading="lazy" width="800" height="200">
+                <div class="card-body">
+                    <h3>Food & Festivals</h3>
+                    <p>Jollof rice, Waakye, Homowo, Aboakyir and many more.</p>
+                    <a class="btn" href="culture.html">Taste Ghana</a>
+                </div>
+            </article>
+            <article class="card">
+                <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=70" alt="Volta mountains in Ghana" loading="lazy" width="800" height="200">
+                <div class="card-body">
+                    <h3>Plan Your Trip</h3>
+                    <p>Estimate your cost and save your travel plan.</p>
+                    <a class="btn" href="plan.html">Start Planning</a>
+                </div>
+            </article>
+        </div>
+        <section>
+            <h2>Why Visit Ghana?</h2>
+            <p>Ghana is known as the gateway to West Africa. It was the first African country south of the Sahara to gain independence in 1957. Today it is famous for its stable democracy, gold, cocoa, Kente cloth, highlife music, and above all, its hospitality. Visitors often say they came as tourists and left as family.</p>>
+        </section>
+    </main>
+   <footer>
+        <p>&copy; <span id="currentyear"></span> Joseph Cudjoe Goka - Ghana.</p>
+        <p id="lastModified"></p>
+        <p><a href="references.html">References</a></p>
+    </footer>  
+</body>
+</html>

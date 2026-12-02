@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinations | Discover Ghana</title>
+    <meta name="description" content="Explore top Ghana destinations: Accra, Kumasi, Cape Coast, Ho, Takoradi and Tamale with prices, ratings and travel tips.">
+    <meta name="author" content="Joseph Cudjoe Goka">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700;900&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/project.css">
+    <script src="scripts/project.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1><a href="index.html">🇬🇭 Discover Ghana</a></h1>
+        <button id="menu">Menu</button>
+        <nav>
+            <ul class="navigation">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="destinations.html" class="active">Destinations</a></li>
+                <li><a href="culture.html">Food & Festivals</a></li>
+                <li><a href="plan.html">Plan Your Trips</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h2>Top Destinations</h2>
+        <p>Filter by region and save your favorites. Favorites are saved with localStorage.</h2>
+        <p>Favorites: <span id="favCount">0</span></p>
+        <div id="favlist"></div>
+        <div class="filter-bar">
+            <button class="active" data-filter="All"></button>
+            <button data-filter="Greater Accra">Greater Accra</button>
+            <button data-filter="Ashanti">Ashanti</button>
+            <button data-filter="Central">Central</button>
+            <button data-filter="Volta">Volta</button>
+            <button data-filter="Western">Western</button>
+            <button data-filter="Northern">Northern</button>
+        </div>
+        <div id="destinationsGrid" class="grid"></div>
+    </main>
+    <footer>
+        <p>&copy; <span id="currentyear"></span>©️Joseph Cudjoe Goka©️Ghana.</p>
+        <p id="lastModified"></p>
+        <p><a href="references.html">References</a></p>
+    </footer> 
+</body>
+</html>
