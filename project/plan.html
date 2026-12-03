@@ -6,14 +6,16 @@
     <title>Plan Your Trip | Discover Ghana</title>
     <meta name="description" content="Plan your trip to Ghana - estimate travel cost, choose destination, month and save your plan.">
     <meta name="author" content="Joseph Cudjoe Goka">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700;900&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles/project.css">
+    <link rel="stylesheet" href="styles/project-large.css">
     <script src="scripts/project.js" defer></script>
 </head>
 <body>
     <header>
-        <h1><a href="index.html">🇬🇭 Discover Ghana</a></h1>
-        <button id="menu">Menu</button>
+        <h1>🇬🇭 Plan Your Trips</h1>
+        <button id="menu"></button>
         <nav>
             <ul class="navigation">
                 <li><a href="index.html">Home</a></li>
@@ -24,16 +26,17 @@
         </nav>
     </header>
     <main>
-        <h2>Plan Your Trips</h2>
         <div id="savedPlan"></div>
         <form id="PlanForm">
             <label for="visitorName">Your Name</label>
             <input type="text" id="visitorName" name="visitorName" required>
+
             <label for="visitorEmail">Email</label>
             <input type="email" id="visitorEmail" name="visitorEmail" required>
+
             <label for="tripDestination">Destination</label>
             <select id="tripDestination" name="tripDestination" required>
-                <option value="">Choose</option>
+                <option value="" disabled selected>Choose</option>
                 <option>Accra</option>
                 <option>Kumasi</option>
                 <option>Cape Coast</option>
@@ -41,29 +44,32 @@
                 <option>Takoradi</option>
                 <option>Tamale</option>
             </select>
+
             <label for="tripMonth">Travel Month</label>
             <input type="month" id="tripMonth" name="tripMonth" required>
+
             <label for="tripDays">Number of Days</label>
             <input type="number" id="tripDays" name="tripDays" min="1" max="30" value="5" required>
 
             <fieldset>
-                <legend>Travel Style</legend>
-                <label><input type="radio" name="style" value="Budget" checked> Budget</label>
+                <legend>Travel Style <span class="optional">(Optional)</span></legend>
+                <label><input type="radio" name="style" value="Budget"> Budget</label>
                 <label><input type="radio" name="style" value="Comfort"> Comfort</label>
                 <label><input type="radio" name="style" value="Luxury"> Luxury</label>
             </fieldset>
 
             <label for="tripNotes">What do you want to experience? <span class="optional">(Optional)</span></label>
-            <label><textarea id="tripNotes" name="tripNotes" rows="4"></textarea>
-            <label><input type="checkbox" id="newsletter" name="newsletter"> Send me Ghana travel tips</label>
-            
+            <textarea id="tripNotes" name="tripNotes" rows="4"></textarea>
+
+            <label class="check-label"><input type="checkbox" id="newsletter" name="newsletter"> Send me Ghana travel tips</label>
+    
             <button type="button" id="calcBtn" class="btn">Calculate Travel Cost</button>
             <div id="tripResult"></div>
             <button type="submit" class="btn">Save My Plan</button>
         </form>
     </main>
     <footer>
-        <p>&copy; <span id="currentyear"></span>©️Joseph Cudjoe Goka©️Ghana.</p>
+        <p>&copy; <span id="currentyear"></span> Joseph Cudjoe Goka - Ghana.</p>
         <p id="lastModified"></p>
         <p><a href="references.html">References</a></p>
     </footer>
